@@ -1,0 +1,23 @@
+.header-grad-text{
+    --violet-grad: #8514f5;
+    --pink-grad: #f637e3;
+    --red-grad: #fa1c05;
+
+    --gradient-header-angular: linear-gradient(
+      90deg,
+      var(--red-grad) 0%,
+      var(--pink-grad) 50%,
+      var(--violet-grad) 100%
+    );
+
+    background: var(--gradient-header-angular);
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+
+    font-size: 3cm;
+    font-weight: 1000;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    border-bottom: 0cm;
+}

@@ -1,0 +1,38 @@
+<div class="contenido">
+    <h1>Primera aplicación base</h1>
+    <p>
+        Ya sabemos cómo crear un nuevo proyecto, siguiendo los pasos descritos en el apartado anterior, con una estructura completa, así que ahora es momento de aprender cómo expandir esta estructura
+        para poder empezar a crear nuestra primera aplicación web que siga una estructura por componentes típica del framework Angular y con la que poder implementar alguna de sus funcionalidades más sencillas.    
+    </p>
+    <p>
+        Para crear un nuevo componente en la aplicación, se puede usar la AngularCLI, llamando el siguiente comando: ng generate component nombre-componente . Esto creará un nuevo directorio con los tres archivos
+        de los que se habló cuando vimos la estructura básica del framework. Así, podemos ir creando los componentes que veamos necesarios para nuestra aplicación, incluso creando componentes hijos o subcomponentes 
+        dentro del directorio del componente padre, etc, siguiendo una estructura ordenada. Al crear nuevos componentes, la idea a tener en cuenta es que cada parte de la interfaz de nuestra aplicación esté formada 
+        por un componente independiente, reutilizable y de fácil modificación (por el desarrollador).
+    </p>
+    <p>
+        Cada componente tendrá su propia etiqueta HTML (que se crea por defecto, pero se puede modificar) la cual sirve para mostrar nuestro componente en la página web, con su estructura, lógica y estilo ya definidos 
+        en su propio directorio. Además, se pueden importar otros componentes al fichero .ts de un componente, permitiendo usar sus etiquetas HTML en el propio fichero HTML del componente que estamos definiendo (sino la 
+        etiqueta HTML solo se puede usar en app.html, esto es, el fichero HTML del componente principal).
+    </p>
+
+
+</div>
+<div class="contenido">
+    <h1>Visualizar resultados</h1>
+    <p>
+        Habiendo conatruido la base de nuestra primera aplicación, es imprescindible tener alguna manera de visualizar la aplicación web y de comprobar que todo funciona correctamente, es por ello que Angular ofrece un servidor de desarrollo 
+        ya integrado, que ya vimos que se puede activar desde AngularCLI con el comando: ng serve , que compila el proyecto y hace que podamos ver la aplicación en la dirección predeterminada: http://localhost:4200/ . Si al compilar aparecen errores,
+        AngularCLI los muestra en la terminal indicando el fichero y la línea que emitieron el error, lo que nos permite localizar problemas de código de una forma rápida para poder corregirlos y continuar desarrollando la aplicación web.
+
+    </p>
+    <p>
+        Además, cada vez que modificamos y guardamos los cambios de un fichero del proyecto, Angular detecta automñaticamente que cambios hemos hecho y recarga la página en el servidor de desarrollo, esto se conoce como "live reload". Como Angular hace 
+        esto automáticamente, no es necesario detener el servidor y volverlo a ejecutar manualmente para poder comprobar las modificaciones, lo que ayuda muchísimo a trabajar y también a ver específicamente qué cambio está ocasionando errores.
+    </p>
+    <p>
+        En resumen, hacer una primera aplicación, esto es, utilizar Angular durante las primeras etapas, pasa por lo que hemos enseñado en este tutorial de crear la aplicación y sus componentes con AngularCLI y cómo visualizar nuestras modificaciones y 
+        resultados en tiempo real. Esto es un paso esencial para aprender el framework Angular, pues permite entender cómo estructurar una aplicación web con Angular por sus elementos básicos, los componentes, para luego pasar a conceptos más avanzados y 
+        fuera del alcance de un tutorial para gente nueva al framework, como es este.
+    </p>
+</div>

@@ -1,0 +1,14 @@
+.menu_side_visible {
+    margin-top: 20px;
+    margin-left: 10px;
+    margin-right: 10px;
+    justify-content: center;
+    display: block;
+    width: max-content;                  
+    height:max-content;
+}
+
+.menu_side_oculto {
+    display: none;
+    width: 1px;                  
+}

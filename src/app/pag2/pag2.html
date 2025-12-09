@@ -1,0 +1,105 @@
+<div class="contenido">
+    <h1>Instalación</h1>
+    <p>
+        Para poder trabajar con el framework de Angular, es indispensable su instalación, ya que no es una librería que se pueda incluir 
+        simplemente en una página web mediante una etiqueta script o importándola en un fichero JavaScript. Angular ofrece un entorno de desarrollo completo 
+        y por lo tanto, requiere una serie de herramientas y de configuraciones previas a su uso que van a permitir la correcta compilación y ejecución 
+        de las aplicaciones web creadas con este framework.
+    </p>
+    <p>
+        A diferencia, para bien o para mal, de otros frameworks de desarrollo web más ligeros, Angular ofrece un ecosistema completo que incluye línea de comandos, 
+        compiladores, servicios locales de gestión de dependencias, etc. Por ello, una instalación adecuada es esencial para garantizar que los proyectos en Angular 
+        funcionen y que se puedan aprovechar todas las funcionalidades que ofrece el framework. 
+    </p>
+    
+
+</div>
+<div class="contenido">
+    <h1>Prerrequisitos de instalación</h1>
+    <p>
+        Como ya se dijo, Angular requiere una instalación previa para poder utilizar el framework. Esta instalación no sólo es descargar archivos, pero preparar un entorno de 
+        desarrollo completo para la creación, compilación y ejecución de proyectos de forma fluida.
+    </p>
+    <p>
+        Antes de instalar Angular, se deben instalar herramientas como Node.js, que es un entorno de ejecución de JavaScript fuera del navegador; npm (Node Package Manager), que permite 
+        gestionar librerías y dependencias de JavaScript; y AngularCLI, que es la herramienta oficial de línea de comandos para generar y administrar proyectos Angular. Sin estas 
+        tres herramientas, Angular no puede funcionar, ya que su compilación y ejecución dependen directamente de ellas.
+    </p>
+    
+
+</div>
+<div class="contenido">
+    <h1>Pasos para instalar Angular</h1>
+    <p>
+        1: El primer paso es instalar Node.js, entorno de ejecuión de JavaScript necesario para compilar los archivos TypeScript que forman parte de los proyectos Angular. Al instalar Node.js 
+        también se instala npm, otra de las herramientas necesarias para usar Angular.
+    </p>
+    <p>
+        2: Tras instalar Node.js se recomienda comprobar que se han instalado correctamente tanto Node como npm. Para ello, se pueden ejecutar en la terminal los comandos: node -v y npm -v , que 
+        sirven para mostrar las versiones instaladas o, en su defecto, detectar si la herramienta no está instalada.
+    </p>
+    <p>
+        3: El tercer paso es la instalación de AngularCLI, usando npm, para poder generar proyectos, componentes, servicios y módulos de manera automatizada y poder ejecutar servidores de desarrollo 
+        y compilar la aplicación web. La instalación global se hace con el comando: npm install -g @angular/cli . Aunque también se puede instalar solamente en el directorio en el que se vaya a desarrollar 
+        el proyecto, situándose en él como directorio de trabajo y ejecutando: npm install @angular/cli 
+    </p>
+    <p>
+        Con estos 3 pasos ya se podría utilizar el framework Angular. Para crear un proyecto se usa el comando: ng new nombre-proyecto , donde sustituyes nombre-proyecto por el nombre del directorio donde 
+        quieras desarrollar el proyecto. Luego, para ejecutar el servidor de desarrollo y comprobar los cambios hechos en la aplicación sin tener que publicar una nueva versión, se entra en el directorio del proyecto 
+        como directorio de trabajo y se ejecuta: ng serve
+    </p>
+    
+
+</div>
+<div class="contenido">
+    <h1>Versiones necesarias</h1>
+    <p>
+        No hay ninguna versión de las herramientas necesarias para el uso de Angular que sea necesaria en específico, pero si recomiendas ciertas versiones para garantizar la compatibilidad entre ellas y evitar errores 
+        durante la ejecución.
+    </p>
+    <p>
+        Para Node.js se recomienda instalar la versión más reciente con LTS (Long Term Support), y para npm, la versión que se use debe ser compatible con la versión de Node instalada. En cuanto a AngularCLI, la versión más 
+        reciente estable es la recomendada, ya que cada versión corrige errores y añade nuevas funcionalidades. 
+    </p>
+    
+
+</div>
+<div class="contenido">
+    <h1>Rutas de instalación</h1>
+    <p>
+        Siguiendo los pasos de instalación de este tutorial, la ruta de instalación de Node.js (y por lo tanto de npm) depende del sistema operativo. En Windows suele instalarse en un nuevo directorio nodejs dentro de Program Files, 
+        esto es, C:\Program Files\nodejs . En macOS y Linux, se suele instalar en /usr/local/bin . 
+    </p>
+    <p>
+        Como vimos, AngularCLI puede instalarse tanto de manera global, como solamente en el directorio donde se quiera trabajar con proyectos de Angular, por lo que el uso de comandos ng está disponible en cualquier ubicación/ruta 
+        (si la instalación es global) o en cualquier ubicación en la ruta del directorio donde se instaló AngularCLI. En cuanto a la carpeta donde se genere el nuevo directorio proyecto de Angular, debe ser una ruta donde el usuario tenga 
+        permisos de lectura y escritura para evitar problemas.
+    </p>
+
+
+</div>
+<div class="contenido">
+    <h1>Variables de entorno</h1>
+    <p>
+        La instalación de Angular no suele requerir modificar las variables de entorno, puesto que, pese a que es necesario que la ruta de instalación de Node.js esté incluida en la variable de entorno PATH (para que los comandos node y npm 
+        puedan ejecutarse desde cualquier directorio), en la mayoría de instalaciones modernas con el comando descrito anteriormente, el instalador de Node configura automáticamente la variable de entorno PATH. La instalación de AngularCLI no 
+        requiere modificar ni crear variables de entorno, puesto que su uso se integra con el de Node y npm.
+    </p>
+
+</div>
+<div class="contenido">
+    <h1>Base de datos</h1>
+    <p>
+        Al ser un framework de desarrollo front-end, es decir, que se encarga solo de la interfaz y de la lógica del cliente, Angular no necesita una base de datos para funcionar. En el caso de que para el desarrollo de la aplicación web se requiera 
+        que datos se almacenen, Angular se conecta con APIs externas que gestionen la base de datos. Esto permite que el framework sea independiente y pueda integrarse con facilidad con casi cualquier tipo de backend.
+    </p>
+
+</div>
+<div class="contenido">
+    <h1>Otros aspectos</h1>
+    <p>
+        Lo anterior resume de forma completa la instalación de Angular, sin embargo, para su mantenimiento y posterior uso se pueden considerar otros aspectos. Por ejemplo, en sistemas operativos Linux/macOS puede ser necesario el uso de permisos adicionales para instalar 
+        algunos paquetes globales de Angular. Otro aspecto importante a tener en cuenta es que las dependencias se mantengan actualizadas para evitar incompatibilidades y errores, esto se puede hacer con el comando: npm update .    
+    </p>
+
+</div>

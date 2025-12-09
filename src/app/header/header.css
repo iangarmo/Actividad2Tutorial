@@ -1,0 +1,40 @@
+.cuadro-grad-text {
+    margin-top: -2.5cm;
+    margin-bottom: -1.5cm;
+}
+
+.header-subtitle {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 0.5cm;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+    margin-top: -0.5cm;
+    color: #000000;
+}
+
+.header-box {
+    justify-content: center;
+    padding: 0cm;
+    border-width: 1mm;
+    border-color: #F3A1DD;
+    border-style: solid;
+    border-top: 0;
+    border-left: 0;
+    border-right: 0;
+    width: 100%;
+}
+
+.menu_banda {
+    justify-content: center;
+    padding: 0;
+    display: flex;                  
+    margin-bottom: -1mm;
+    width: 100%;
+    align-items: center;
+}
+
+main {
+    width: 100%;
+    padding: 0;
+}

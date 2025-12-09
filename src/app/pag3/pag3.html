@@ -1,0 +1,54 @@
+<div class="contenido">
+    <h1>Primeros pasos</h1>
+    <p>
+        Una vez completada la instalación de Angular, ya podemos crear nuestro primer proyecto, que nos servirá para familiarizarnos con el funcionamiento 
+        básico del framework y para entender cómo se estructuran los proyectos de Angular. Para ellos, a continuación habrá una guía detallada de creación 
+        de un proyecto sencillo, como comprender sus ficheros y la ejecución de una aplicación web sencilla ("Hola Mundo") en el servidor de desarrollo.    
+    </p>
+    <p>
+        Como se explicó en el apartado anterior, para crear un nuevo proyecto se utiliza la AngularCLI, que permite crear el directorio del proyecto desde 
+        cero con la estructura completa y lista para usar, de forma automática. Para ello, se debe ejecutar, en el directorio de trabajo donde se quiera guardar 
+        el proyecto y que debe tener instalada la AngularCLI, el siguiente comando: ng new nombre-proyecto . 
+    </p>
+    <p>
+        Este comando genera automáticamente todos los directorios y ficheros necesarios para comenzar a trabajar en Angular, como son la configuración inicial del 
+        proyecto, los módulos principales y el componente raíz (app).
+    </p>
+    <p>
+        Una vez creado el directorio de trabajo, se debe acceder a él como directorio de trabajo (usando comandos cd con ruta absoluta o relativa), hecho esto, usando 
+        el comando: ng serve , se activa el servidor de desarrollo, haciendo que el proyecto se compile y se pueda acceder a él desde el navegador mediante la dirección 
+        http://localhost:4200 . Sin haber cambiado nada en el proyecto, Angular, en las versiones más nuevas, ya muestra una aplicación web con un mensaje y estilos básicos 
+        predeterminados, que se pueden editar y eliminar para escribir nuestra propia aplicación.
+    </p>
+
+
+</div>
+<div class="contenido">
+    <h1>Hola Mundo</h1>
+    <p>
+        En este punto, con el proyecto ya creado, podemos modificarlo para crear nuestra propia aplicación web que muestre el clásico "Hola Mundo". Para ello, debemos modificar el 
+        contenido HTML del componente principal app, que dentro del proyecto se encuentra en la ruta src/app/app.html (en la versión Angular 21), borrando el contenido predeterminado 
+        y sustituyéndolo por algo como: "Hola Mundo" (con etiquetas HTML). Así, al acceder en el navegador a la dirección del servidor de desarrollo, veremos nuestro mensaje escrito en la página.
+    </p>
+    <p>
+        Con conocimientos sobre HTML y CSS, ya sabríamos hacer una aplicación web básica, que no utiliza ninguna funcionalidad propia a Angular, con este framework. Sin embargo, hay muchas más cosas
+        que se pueden hacer con este framework y de las que se hablará en el siguiente apartado del tutorial, aunque, siendo este un tutorial y, por lo tanto, con un alcance inicial, es imposible hablar 
+        de todo lo que puede ofrecer Angular.
+    </p>
+</div>
+<div class="contenido">
+    <h1>Estructura básica</h1>
+    <p>
+        Este primer proyecto también nos permite empezar a entender la estructura básica de Angular. Los directorios src y app contienen los componentes, que son como bloques de construcción de la web, con estilo, 
+        lógica y estructura propios. Cada componente es un directorio que contiene tres archivos principales: un fichero .ts para la lógica del componente, un fichero .html para la estructura y la vista, y un fichero .css 
+        para los estilos de los elementos del componente.
+    </p>
+    <p>
+        Como vemos, cada componente está bien separado del resto, con lógica y estilo distintos (aunque investigando más, encontrarás cómo pueden interactuar entre sí), lo que, como ya dijimos, va a facilitar el mantenimiento, 
+        potencial de desarrollo cooperativo y claridad del proyecto. 
+    </p>
+    <p>
+        Si con este tutorial has conseguido entender los primeros pasos y la estructura básica de Angular, la puerta se abre hacia conceptos más avanzados como el enrutamiento o los servicios que hacen de Angular un framework 
+        interesante.
+    </p>
+</div>

@@ -1,0 +1,15 @@
+<section class="header-box" #observado>
+    <div style="display: flex; align-items: center; justify-content: center;" class="cuadro-grad-text">
+        <app-header-grad-text></app-header-grad-text>
+        <app-header-logo [routerLink]="'/'" ></app-header-logo>
+    </div>
+    <p class="header-subtitle">El tutorial de Angular</p>
+    <div class="menu_banda">
+        <app-header-sect-menu [routerLink]="'/pag1'" menu_option="1.¿Por qué usar Angular?"></app-header-sect-menu>
+        <app-header-sect-menu [routerLink]="'/pag2'" menu_option="2.Instalación"></app-header-sect-menu>
+        <app-header-sect-menu [routerLink]="'/pag3'" menu_option="3.Primeros pasos"></app-header-sect-menu>
+        <app-header-sect-menu [routerLink]="'/pag4'" menu_option="4.Primera aplicación"></app-header-sect-menu>
+        <app-header-sect-menu [routerLink]="'/pag5'" menu_option="5.Funcionamiento básico"></app-header-sect-menu>
+        <app-header-sect-menu [routerLink]="'/pag6'" menu_option="6.Conclusiones y background"></app-header-sect-menu>
+    </div>
+</section>

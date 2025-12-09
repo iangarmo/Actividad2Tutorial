@@ -1,0 +1,63 @@
+<div class="contenido">
+    <h1>Funcionamiento básico</h1>
+    <p>
+        El funcionamiento de Angular está fuertemente influenciado por su estructura en componentes que separa la lógica y la presentación de todos los elementos de la aplicación web  y que es además un framework independiente de la gestión de datos, 
+        lo que permite crear aplicaciones escalables y fáciles de mantener. Por ello, entender cómo trabaja y funciona Angular pasa por comprender sobre que elementos actúa el framework, cómo se modifican los archivos principales de cada aplicación y 
+        de qué forma podemos referenciar estos ficheros  (componentes) entre sí o con otras aplicaciones.
+    </p>
+</div>
+<div class="contenido">
+    <h1>Actuación de Angular en la aplicación</h1>
+    <p>
+        Debido a su arquitectura particular, Angular no actúa sobre páginas HTML tradicionales directamente, sino que funciona sobre las unidades estructurales del framework, los componentes. Estos componentes no actúan como páginas individuales, sino que 
+        Angular los integra según como los estructure el usuario, dentro de una sola página en la aplicación, ya que, como habíamos dicho, Angular crea estructuras SPA (Single Page Applications), esto es, que la navegación dentro de la aplicación no hace que 
+        se recargue la página por completo, sino sólo las secciones específicas de la página que deban actualizarse. 
+    </p>
+    <p>
+        Además, el framework también puede actuar, entre otros, sobre otros elementos propios de una aplicación web Angular como son los módulos (.module.ts) que organizan grupos de componentes, normalmente en base a sus funcionalidades; los servicios ( .service.ts ), que 
+        sirven para gestionar la lógica de negocio y para comunicarse con las APIs (recordemos que Angular no dispone de una base de datos y se centra en el desarrollo frontend); las rutas, que son los "enlaces" de Angular, siendo los elementos que permiten la 
+        navegación por la aplicación y por tanto cambiar de vista sin recargar la página entera; y los assets, elementos del directorio assets que suelen ser ficheros estáticos como imágenes o iconos.
+    </p>
+</div>
+<div class="contenido">
+    <h1>Edición y gestión de ficheros en Angular</h1>
+    <p>
+       Para modificar los ficheros que forman el framework, se puede usar cualquier editor de código, como VS Code o similares. Esta modificación debe seguir una organización predefinida por el framework, para facilitar el mantenimiento de la aplicación. 
+    </p>
+    <p ng-non-bindable>
+       La edición de los ficheros HTML puede ser de texto y estructura HTML normal o usando directivas de Angular. Las directivas son instrucciones especiales que se colocan dentro de las etiquetas HTML para añadir un comportamiento dinámico a la estructura 
+       y vista de la página, permitiendo mostrar/ocultar elementos, repetir listas, enlazar datos, etc. Algunas de las más importantes son: *ngIf, que muestra un elemento solo si se cumple la condición a la que está asociada, funcionando como un if pero aplicado 
+       a lenguaje HTML; *ngFor, que recorre cada elemento de array, permitiendo, por ejemplo, hacer una lista con todos los elementos que contenga, repitiendo el contenido de la etiqueta tantas veces como elementos tenga el array. Esto se hace accediendo a los datos 
+       con binding, la sintaxis es {{ variable_descrita_en_.ts }\}, sin el \, pero es necesario para que Angular no lo interprete como un binding de verdad; ngClass, que permite cambiar la clase CSS de una etiqueta HTML, en el fichero HTML de un componente, dinámicamente en función de estados o condiciones definidos en el fichero de lógica del componente, 
+       [property], que sirve para enlazar una propiedad definida en el fichero de lógica de un componente con una etiqueta de su HTML, enviando el valor que tenga definido en el componente hacia su vista; y (event); que vincula eventos, predefinidos o creados por el desarrollador, 
+       con métodos que hayan sido creados en el fichero de lógica, lo que permite que el usuario interactue con la interfaz. Además, se puede referenciar en el HTML de un componente, cualquier otra vista de otro componente que se haya importado en el fichero .ts del componente.
+    </p>
+    <p>
+        La edición de los ficheros de lógica .ts (TypeScript) consiste en la gestión y modificación de las clases que representan los componentes y servicios. En estos ficheros se encuentran las propiedades que almacenan información sobre el componente, y que permiten, por 
+        ejemplo, mostrarlo con un estilo distinto en función del valor de dicha propiedad (usando ngClass ya descrito); métodos y funciones que manipulan los datos, crean eventos o responden a eventos; y decoradores como @Component o @Injectable, que sirven respectivamente 
+        para indicar que una clase del fichero es un componente y para permitir que una clase actúe como un servicio recibiendo dependencias mediante inyección.
+    </p>
+    <p>
+        La edición de archivos CSS es la misma que en la creación de una aplicación web sin ningún framework, con la diferencia de que la división por componentes permite que cada uno tenga sus propios estilos aislados por defecto. Además, hay ficheros de configuración .json 
+        cuya modificación permite gestionar qué scripts se incluyen, configuraciones de compilación, rutas dentro del proyecto, compatibilidad con navegadores, etc.
+    </p>
+</div>
+<div class="contenido">
+    <h1>Referenciar ficheros en la aplicación</h1>
+    <p>
+        Los ficheros creados en un proyecto Angular se pueden referenciar internamente mediante el uso de módulos, importaciones y rutas sin necesidad de usar bases de datos o aplicaciones externas, aunque veremos que en algunos casos una aplicación web de Angular si puede interactuar 
+        con elementos externos.
+    </p>
+    <p>
+        Las referencias internas dentro de Angular son la forma en cómo se referencian entre sí componentes, módulos y servicios. Estas se pueden hacer mediantes imports TypeScript, que siguen la sintaxis: " import &#123; NombreCompServMod &#125; from 'rutaDentroDelProyecto' "; mediante las etiquetas HTML 
+        personalizadas de cada componente que se definen en su fichero TypeScript; y mediante declaraciones en los módulos, necesarias para que Angular reconozca y pueda utilizar el componente que se quiera en ellos.
+    </p>
+    <p>
+        A pesar de que Angular es un framework de desarrollo front-end que no necesita una base de datos, una aplicación web creada con Angular puede conectar con aplicaciones externas en caso de necesitar datos externos o interactuar con otros sistemas. Para ello, se pueden utilizar APIs REST implementadas 
+        con HttpClient, obteniendo información de otros servicios externos mediante URLs (GET /... , POST/... , etc); bibliotecas de JavaScript externas a Angular instaladas usando npm e importadas en el módulo o componente que las necesite; y mediante micro-frontends, que es una forma de estructurar aplicaciones 
+        web de forma que se dividan en pequeñas partes independientes, cada una hecha, normalmente, con frameworks distintos, pudiendo interactuar los frameworks entre sí al estar integrados en una única aplicación.
+    </p>
+    <p>
+        Asimismo, se pueden referenciar archivos estáticos externos como iconos, PDFs, vídeos e imágenes que se guardan en el directorios /assets o /public (dependiendo de la versión de Angular, se recomienda uno u otro) y que se referencian directamente desde los ficheros HTML mediante rutas relativas o absolutas.
+    </p>
+</div>
